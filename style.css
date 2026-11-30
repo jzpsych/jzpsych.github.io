@@ -30,7 +30,7 @@ ol li { margin: 0 0 .8rem; padding-left: 1.5rem; text-indent: -1.5rem; }
 .links, .note, .count, .meta { font-family: system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
 .links a { color: var(--link); }
 .count { font-size: .9rem; }
-dl { display: grid; grid-template-columns: 7rem 1fr; gap: .3rem 1rem; }
+dl { display: grid; grid-template-columns: 8.5rem 1fr; gap: .3rem 1rem; }
 dt { color: var(--muted); }
 dd { margin: 0; }
 footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: .8rem; }
