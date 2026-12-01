@@ -15,7 +15,7 @@ from pathlib import Path
 KEEP = ["id", "type", "status", "peer_reviewed", "year", "authors_list", "title", "title_translated",
         "language", "journal", "volume", "issue", "pages", "book_title", "editors", "edition",
         "publisher", "place", "doi", "url", "preprint_url", "open_data_url", "shared_authorship",
-        "registered_report"]
+        "registered_report", "abstract"]
 
 
 def with_ellipsis(entry):

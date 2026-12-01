@@ -132,6 +132,8 @@ def entry(e):
         tail += f' <span class="note">{"; ".join(notes)}.</span>'
     if links:
         tail += f' <span class="links">{" · ".join(links)}</span>'
+    if e.get("abstract"):
+        tail += f'<details><summary>Abstract</summary><p>{esc(e["abstract"])}</p></details>'
     return f'<li>{"".join(parts).strip()}{tail}</li>'
 
 

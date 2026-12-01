@@ -14,8 +14,34 @@
 <main>
 <h1>Publications</h1>
 <p class="meta">{{total}} entries. {{nav}}</p>
+<div id="search"></div>
 {{body}}
 </main>
 <footer class="meta">Also listed on <a href="https://orcid.org/0000-0001-6975-2356">ORCID</a> and <a href="https://scholar.google.de/citations?user=5o09IoYAAAAJ&amp;hl=en">Google Scholar</a>.</footer>
+<script>
+(function () {
+  var box = document.getElementById("search");
+  var input = document.createElement("input");
+  input.type = "search";
+  input.placeholder = "Search authors, titles and abstracts";
+  input.setAttribute("aria-label", "Search publications");
+  box.appendChild(input);
+  var items = Array.prototype.slice.call(document.querySelectorAll("main li"));
+  var text = items.map(function (li) { return li.textContent.toLowerCase(); });
+  input.addEventListener("input", function () {
+    var terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    items.forEach(function (li, i) {
+      li.hidden = !terms.every(function (t) { return text[i].indexOf(t) !== -1; });
+    });
+    document.querySelectorAll("main h2, main h3").forEach(function (h) {
+      var list = h.tagName === "H3" ? [h.nextElementSibling] : [];
+      if (h.tagName === "H2") {
+        for (var n = h.nextElementSibling; n && n.tagName !== "H2"; n = n.nextElementSibling) if (n.tagName === "OL") list.push(n);
+      }
+      h.hidden = list.every(function (ol) { return !ol || !ol.querySelector("li:not([hidden])"); });
+    });
+  });
+})();
+</script>
 </body>
 </html>
