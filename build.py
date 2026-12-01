@@ -30,6 +30,9 @@ def author_list(authors):
         if a.get("ellipsis"):
             names.append(None)
             continue
+        if a.get("literal"):
+            names.append(esc(a["literal"]))
+            continue
         fam, giv = a.get("family") or "", a.get("given") or ""
         name = esc(f"{fam}, {giv}" if giv else fam)
         if fam == OWNER[0] and giv.startswith(OWNER[1]):
@@ -53,8 +56,23 @@ def editor_list(editors):
     eds = [esc(x.strip()) for x in (editors or "").split(";") if x.strip()]
     if not eds:
         return ""
-    s = eds[0] if len(eds) == 1 else ", ".join(eds[:-1]) + " &amp; " + eds[-1]
+    if len(eds) == 1:
+        s = eds[0]
+    elif len(eds) == 2:
+        s = f"{eds[0]} &amp; {eds[1]}"
+    else:
+        s = ", ".join(eds[:-1]) + ", &amp; " + eds[-1]
     return s + (" (Eds.), " if len(eds) > 1 else " (Ed.), ")
+
+
+def end(title, trans):
+    """Closing period unless the title already ends with ? or !."""
+    return "" if not trans and title[-1:] in "?!" else "."
+
+
+def shown(e):
+    """Manuscripts under review are listed only when a preprint is available."""
+    return e["status"] != "preprint" or bool(e["doi"] or e["url"] or e["preprint_url"])
 
 
 def link(url, label):
@@ -66,9 +84,10 @@ def entry(e):
         "in press" if e["status"] == "in press" else "n.d.")
     parts = [f"{author_list(e['authors_list'])} ({year}). "]
     title = esc(e["title"]).rstrip(".")
+    trans = f' [{esc(e["title_translated"]).rstrip(".")}]' if e.get("title_translated") else ""
     t = e["type"]
     if t in ("chapter", "conference_paper") and e["book_title"]:
-        parts.append(f"{title}. In ")
+        parts.append(f"{title}{trans}{end(title, trans)} In ")
         parts.append(editor_list(e["editors"]))
         bt = f"<em>{esc(e['book_title'])}</em>"
         extra = [x for x in (e["edition"], f"pp. {e['pages']}" if e["pages"] else None) if x]
@@ -78,11 +97,11 @@ def entry(e):
         if e["publisher"]:
             parts.append(f"{esc(e['publisher'])}. ")
     elif t == "book":
-        parts.append(f"<em>{title}</em>. ")
+        parts.append(f"<em>{title}</em>{trans}{end(title, trans)} ")
         if e["publisher"]:
             parts.append(f"{esc(e['publisher'])}. ")
     else:
-        parts.append(f"{title}. ")
+        parts.append(f"{title}{trans}{end(title, trans)} ")
         if e["journal"]:
             src = f"<em>{esc(e['journal'])}"
             if e["volume"]:
@@ -113,11 +132,13 @@ def entry(e):
         tail += f' <span class="note">{"; ".join(notes)}.</span>'
     if links:
         tail += f' <span class="links">{" · ".join(links)}</span>'
+    if e.get("abstract"):
+        tail += f'<details><summary>Abstract</summary><p>{esc(e["abstract"])}</p></details>'
     return f'<li>{"".join(parts).strip()}{tail}</li>'
 
 
 def main():
-    pubs = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
+    pubs = [e for e in json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8")) if shown(e)]
     groups = defaultdict(list)
     for e in pubs:
         for key, _, test in SECTIONS:

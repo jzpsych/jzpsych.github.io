@@ -35,3 +35,12 @@ dt { color: var(--muted); }
 dd { margin: 0; }
 footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: .8rem; }
 @media (max-width: 30rem) { dl { grid-template-columns: 1fr; } dd { margin-bottom: .5rem; } }
+details { text-indent: 0; margin-top: .25rem; }
+summary { cursor: pointer; font-family: system-ui, sans-serif; font-size: .82rem; color: var(--link); }
+details p { margin: .4rem 0 .2rem; font-size: .92rem; line-height: 1.5; }
+#search input {
+  width: 100%; margin: .8rem 0 .2rem; padding: .45rem .6rem;
+  font: .95rem system-ui, sans-serif; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--rule); border-radius: 3px;
+}
+[hidden] { display: none !important; }
