@@ -1,5 +1,169 @@
 [
  {
+  "id": "JZ0256",
+  "type": "preprint",
+  "status": "preprint",
+  "peer_reviewed": false,
+  "year": 2026,
+  "authors_list": [
+   {
+    "family": "Seitz",
+    "given": "K. I."
+   },
+   {
+    "family": "Zimmermann",
+    "given": "J."
+   },
+   {
+    "family": "Kramer",
+    "given": "L."
+   },
+   {
+    "family": "Hashagen",
+    "given": "P."
+   },
+   {
+    "family": "Neukel",
+    "given": "C."
+   },
+   {
+    "family": "Schmahl",
+    "given": "C."
+   },
+   {
+    "family": "Bertsch",
+    "given": "K."
+   },
+   {
+    "family": "Herpertz",
+    "given": "S. C."
+   }
+  ],
+  "title": "The longitudinal course of borderline personality disorder: Symptomatology, psychosocial functioning, and factors associated with long-term outcomes",
+  "title_translated": null,
+  "language": "en",
+  "journal": "medRxiv",
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "book_title": null,
+  "editors": "",
+  "edition": null,
+  "publisher": null,
+  "place": null,
+  "doi": null,
+  "url": "https://www.medrxiv.org/content/10.64898/2026.11.20.26368592",
+  "preprint_url": null,
+  "open_data_url": null,
+  "shared_authorship": null,
+  "registered_report": false
+ },
+ {
+  "id": "JZ0257",
+  "type": "preprint",
+  "status": "preprint",
+  "peer_reviewed": false,
+  "year": 2026,
+  "authors_list": [
+   {
+    "family": "Zimmermann",
+    "given": "J."
+   },
+   {
+    "family": "Wessels",
+    "given": "N. M."
+   },
+   {
+    "family": "Rau",
+    "given": "R."
+   },
+   {
+    "family": "Freyer",
+    "given": "N."
+   },
+   {
+    "family": "Leising",
+    "given": "D."
+   }
+  ],
+  "title": "Who agrees with whom about what? A tutorial on multilevel profile analysis of person judgments with the R package profilemlm",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "book_title": null,
+  "editors": "",
+  "edition": null,
+  "publisher": null,
+  "place": null,
+  "doi": "10.31234/osf.io/5czt9_v1",
+  "url": "https://doi.org/10.31234/osf.io/5czt9_v1",
+  "preprint_url": null,
+  "open_data_url": null,
+  "shared_authorship": null,
+  "registered_report": false
+ },
+ {
+  "id": "JZ0258",
+  "type": "preprint",
+  "status": "preprint",
+  "peer_reviewed": false,
+  "year": 2026,
+  "authors_list": [
+   {
+    "family": "Kaurin",
+    "given": "A."
+   },
+   {
+    "family": "Krakau",
+    "given": "L."
+   },
+   {
+    "family": "Philippi",
+    "given": "P."
+   },
+   {
+    "family": "Demirgüneş",
+    "given": "E. A."
+   },
+   {
+    "family": "Mann",
+    "given": "H."
+   },
+   {
+    "family": "Halabi",
+    "given": "S."
+   },
+   {
+    "ellipsis": true
+   },
+   {
+    "family": "Zimmermann",
+    "given": "J."
+   }
+  ],
+  "title": "Structure and dynamics of daily psychopathology in ethnoracially minoritized youth: Links to discrimination and stress",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "book_title": null,
+  "editors": "",
+  "edition": null,
+  "publisher": null,
+  "place": null,
+  "doi": "10.31234/osf.io/dfehu_v1",
+  "url": "https://doi.org/10.31234/osf.io/dfehu_v1",
+  "preprint_url": null,
+  "open_data_url": null,
+  "shared_authorship": null,
+  "registered_report": false
+ },
+ {
   "id": "JZ0001",
   "type": "preprint",
   "status": "preprint",
@@ -24,7 +188,9 @@
    }
   ],
   "title": "Can large language models code reality criteria in autobiographical statements? Reliability and validity of an artificial intelligence–based tool for Criteria-Based Content Analysis",
-  "journal": "PsyArxiv",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -61,7 +227,9 @@
    }
   ],
   "title": "Maladaptive personality traits and statement validity assessment: Mapping DSM-5 trait domains and facets onto lying, suggestibility, and autobiographical memory quality",
-  "journal": "PsyArxiv",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -102,7 +270,9 @@
    }
   ],
   "title": "Getting the Personality Inventory for DSM-5 ready for clinical practice: Population-representative norms that embrace uncertainty",
-  "journal": "PsyArxiv",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -143,7 +313,9 @@
    }
   ],
   "title": "Measurement invariance and sociodemographic differences at the lowest level of the psychopathology hierarchy: An analysis of the German HiTOP-SR",
-  "journal": "PsyArxiv",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -183,8 +355,10 @@
     "given": "F."
    }
   ],
-  "title": "Beyond Nuances: Measurement Non-Invariance as a Source of Item-Level Predictive Gains",
-  "journal": "PsyArxiv",
+  "title": "Beyond nuances: Measurement non-invariance as a source of item-level predictive gains",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -239,8 +413,10 @@
     "given": "E. M."
    }
   ],
-  "title": "Development and Validation of the Cross-Modal Inventory of Common Factors and Facilitative Interpersonal Skills (CMICF): A Patient-Reported Measure for Psychiatric and Psychotherapeutic Care",
-  "journal": "PsyArxiv",
+  "title": "Development and validation of the Cross-Modal Inventory of Common Factors and Facilitative Interpersonal Skills (CMICF): A patient-reported measure for psychiatric and psychotherapeutic care",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -373,6 +549,8 @@
    }
   ],
   "title": "Assessment of the hierarchical taxonomy of psychopathology: Introducing the HiTOP self-report (HiTOP-SR)",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -414,7 +592,9 @@
    }
   ],
   "title": "Maladaptive personality trait change during the first eight months of the COVID-19 pandemic in the German general population",
-  "journal": "PsyArxiv",
+  "title_translated": null,
+  "language": "en",
+  "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
   "pages": null,
@@ -467,6 +647,8 @@
    }
   ],
   "title": "Development and initial evaluation of the German version of the Hierarchical Taxonomy of Psychopathology Self-Report (HiTOP-SR)",
+  "title_translated": null,
+  "language": "en",
   "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
@@ -520,6 +702,8 @@
    }
   ],
   "title": "My intuition lets me know what you feel! Meta-cognitive certainty in persons with personality functioning impairments and the effectof intuition (vs. deliberation)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": null,
   "issue": null,
@@ -561,6 +745,8 @@
    }
   ],
   "title": "A matter of time? The impact of time frames on the self-report assessment of personality pathology",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": null,
   "issue": null,
@@ -618,6 +804,8 @@
    }
   ],
   "title": "Interindividual differences in treatment effects of a personality change intervention on life and domain satisfaction",
+  "title_translated": null,
+  "language": "en",
   "journal": "American Psychologist",
   "volume": null,
   "issue": null,
@@ -687,6 +875,8 @@
    }
   ],
   "title": "Hierarchische Taxonomie der Psychopathologie (HiTOP): Ein neues Modell zur Beschreibung psychischer Probleme",
+  "title_translated": "Hierarchical Taxonomy of Psychopathology (HiTOP): A new model for describing mental health problems",
+  "language": "de",
   "journal": "Psychologische Rundschau",
   "volume": null,
   "issue": null,
@@ -728,6 +918,8 @@
    }
   ],
   "title": "Mind the gap: Interpersonal complementarity and goal-behaviour matching in daily life",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": null,
   "issue": null,
@@ -777,6 +969,8 @@
    }
   ],
   "title": "The Italian Certainty About Mental States Questionnaire: Validation and links to schizotypy and psychoticism",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": null,
   "issue": null,
@@ -878,6 +1072,8 @@
    }
   ],
   "title": "Impairment in the hierarchical taxonomy of psychopathology",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": null,
   "issue": null,
@@ -951,6 +1147,8 @@
    }
   ],
   "title": "Ten concerns about volitional personality change interventions—and how to address them",
+  "title_translated": null,
+  "language": "en",
   "journal": "Perspectives on Psychological Science",
   "volume": null,
   "issue": null,
@@ -1008,6 +1206,8 @@
    }
   ],
   "title": "Dynamic processes in narcissism and affect across Chinese and American individuals: A registered report",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality and Social Psychology",
   "volume": null,
   "issue": null,
@@ -1061,6 +1261,8 @@
    }
   ],
   "title": "Self-efficacy predicts differential neuroticism change in a smartphone-based intervention",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality and Social Psychology",
   "volume": null,
   "issue": null,
@@ -1110,6 +1312,8 @@
    }
   ],
   "title": "Intuitive judgments of strangers are more popular but not more accurate than deliberate ones",
+  "title_translated": null,
+  "language": "en",
   "journal": "Social Psychological and Personality Science",
   "volume": null,
   "issue": null,
@@ -1163,6 +1367,8 @@
    }
   ],
   "title": "Validation of the Hierarchical Taxonomy of Psychopathology Brief Report (HiTOP-BR) in two German-speaking samples",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": null,
   "issue": null,
@@ -1268,6 +1474,8 @@
    }
   ],
   "title": "Die Differentielle und Persönlichkeitspsychologie im Jahr 2025: Stand, Entwicklungen und Ausblick",
+  "title_translated": "Differential and personality psychology in 2025: Status, developments, and prospects",
+  "language": "de",
   "journal": "Psychologische Rundschau",
   "volume": null,
   "issue": null,
@@ -1324,6 +1532,8 @@
    }
   ],
   "title": "Emotion recognition, face processing and crystallized intelligence in personality pathology: A multimethod study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychiatry Research",
   "volume": "367",
   "issue": null,
@@ -1421,6 +1631,8 @@
    }
   ],
   "title": "Intensified return to work clinical aftercare for sick-listed employees with diagnosed mental disorders in Germany: Effects of a multicentre randomized controlled trial",
+  "title_translated": null,
+  "language": "en",
   "journal": "BMC Psychiatry",
   "volume": "26",
   "issue": null,
@@ -1458,6 +1670,8 @@
    }
   ],
   "title": "Dimensionale Diagnostik von Persönlichkeitsstörungen in der Praxis: Das SCID-5-AMPD im Überblick",
+  "title_translated": "Dimensional assessment of personality disorders in practice: An overview of the SCID-5-AMPD",
+  "language": "de",
   "journal": "Die Psychotherapie",
   "volume": "71",
   "issue": "5",
@@ -1510,7 +1724,9 @@
     "given": "J. A."
    }
   ],
-  "title": "A Latent Structural Comparison Between the Circumplex Scales of Interpersonal Problems (CSIP) and the Inventory of Interpersonal Problems (IIP-C)",
+  "title": "A latent structural comparison between the Circumplex Scales of Interpersonal Problems (CSIP) and the Inventory of Interpersonal Problems (IIP-C)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "108",
   "issue": "5",
@@ -1611,14 +1827,208 @@
     "given": "L."
    },
    {
-    "ellipsis": true
+    "family": "Cornell",
+    "given": "J."
+   },
+   {
+    "family": "Davis",
+    "given": "E. P."
+   },
+   {
+    "family": "Dobson",
+    "given": "K. S."
+   },
+   {
+    "family": "Dozeman",
+    "given": "E."
+   },
+   {
+    "family": "Gilbody",
+    "given": "S."
+   },
+   {
+    "family": "Hankin",
+    "given": "B. L."
+   },
+   {
+    "family": "Haringsma",
+    "given": "R."
+   },
+   {
+    "family": "Hoorelbeke",
+    "given": "K."
+   },
+   {
+    "family": "Irwin",
+    "given": "M. R."
+   },
+   {
+    "family": "Jansen",
+    "given": "F."
+   },
+   {
+    "family": "Jonassen",
+    "given": "R."
+   },
+   {
+    "family": "Karyotaki",
+    "given": "E."
+   },
+   {
+    "family": "Kawakami",
+    "given": "N."
+   },
+   {
+    "family": "Klein",
+    "given": "J. P."
+   },
+   {
+    "family": "Konnert",
+    "given": "C."
+   },
+   {
+    "family": "Imamura",
+    "given": "K."
+   },
+   {
+    "family": "Landrø",
+    "given": "N. I."
+   },
+   {
+    "family": "Lara",
+    "given": "M. A."
+   },
+   {
+    "family": "Le",
+    "given": "H.-N."
+   },
+   {
+    "family": "Lehr",
+    "given": "D."
+   },
+   {
+    "family": "Luciano",
+    "given": "J. V."
+   },
+   {
+    "family": "Moritz",
+    "given": "S."
+   },
+   {
+    "family": "Mossey",
+    "given": "J. M."
+   },
+   {
+    "family": "Muñoz",
+    "given": "R. F."
+   },
+   {
+    "family": "Muntingh",
+    "given": "A."
+   },
+   {
+    "family": "Nobis",
+    "given": "S."
+   },
+   {
+    "family": "Olmstead",
+    "given": "R."
+   },
+   {
+    "family": "Otero",
+    "given": "P."
+   },
+   {
+    "family": "Pibernik-Okanović",
+    "given": "M."
+   },
+   {
+    "family": "Pot",
+    "given": "A. M."
+   },
+   {
+    "family": "Reynolds",
+    "given": "C. F."
+   },
+   {
+    "family": "Rovner",
+    "given": "B. W."
+   },
+   {
+    "family": "Sanabria-Mazo",
+    "given": "J. P."
+   },
+   {
+    "family": "Sander",
+    "given": "L. B."
+   },
+   {
+    "family": "Smit",
+    "given": "F."
+   },
+   {
+    "family": "Snoek",
+    "given": "F. J."
+   },
+   {
+    "family": "Spek",
+    "given": "V."
+   },
+   {
+    "family": "Spinhoven",
+    "given": "P."
+   },
+   {
+    "family": "Stelmach",
+    "given": "L."
+   },
+   {
+    "family": "Terhorst",
+    "given": "Y."
+   },
+   {
+    "family": "Vázquez",
+    "given": "F. L."
+   },
+   {
+    "family": "Verdonck-De Leeuw",
+    "given": "I."
+   },
+   {
+    "family": "Watkins",
+    "given": "E."
+   },
+   {
+    "family": "Yang",
+    "given": "W."
+   },
+   {
+    "family": "Wong",
+    "given": "S. Y. S."
    },
    {
     "family": "Zimmermann",
     "given": "J."
    },
    {
-    "ellipsis": true
+    "family": "Sakata",
+    "given": "M."
+   },
+   {
+    "family": "Furukawa",
+    "given": "T. A."
+   },
+   {
+    "family": "Leucht",
+    "given": "S."
+   },
+   {
+    "family": "Cuijpers",
+    "given": "P."
+   },
+   {
+    "family": "Buntrock",
+    "given": "C."
    },
    {
     "family": "Ebert",
@@ -1626,6 +2036,8 @@
    }
   ],
   "title": "Psychological intervention in individuals with subthreshold depression: Individual participant data meta-analysis of treatment effects and moderators",
+  "title_translated": null,
+  "language": "en",
   "journal": "British Journal of Psychiatry",
   "volume": "229",
   "issue": "1",
@@ -1754,7 +2166,9 @@
     "given": "L."
    }
   ],
-  "title": "Ambulatory assessment in mental health: expert consensus and recommendations",
+  "title": "Ambulatory assessment in mental health: Expert consensus and recommendations",
+  "title_translated": null,
+  "language": "en",
   "journal": "Nature Mental Health",
   "volume": "4",
   "issue": "6",
@@ -1868,6 +2282,8 @@
    }
   ],
   "title": "Volitional personality development: Theoretical foundations, empirical advances, and future directions for personality change interventions",
+  "title_translated": null,
+  "language": "en",
   "journal": "Social and Personality Psychology Compass",
   "volume": "20",
   "issue": "5",
@@ -1917,6 +2333,8 @@
    }
   ],
   "title": "Maladaptive personality traits in primary care: Validation of the German Modified Brief Personality Inventory for DSM-5 (PID5BF + M)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "33",
   "issue": "5",
@@ -1974,6 +2392,8 @@
    }
   ],
   "title": "Long-term stability of perceived childhood trauma in individuals with borderline personality disorder",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Psychotraumatology",
   "volume": "17",
   "issue": "1",
@@ -2010,14 +2430,229 @@
     "given": "J."
    },
    {
-    "ellipsis": true
+    "family": "Hollandt",
+    "given": "M."
+   },
+   {
+    "family": "Reinhard",
+    "given": "M. A."
+   },
+   {
+    "family": "Boger",
+    "given": "S."
+   },
+   {
+    "family": "Daldrup",
+    "given": "L."
+   },
+   {
+    "family": "Eldem",
+    "given": "L."
+   },
+   {
+    "family": "Gebhardt",
+    "given": "P."
+   },
+   {
+    "family": "Heinrich",
+    "given": "S."
+   },
+   {
+    "family": "Hirsmueller",
+    "given": "M."
+   },
+   {
+    "family": "Millerowski",
+    "given": "J."
+   },
+   {
+    "family": "Richter",
+    "given": "M."
+   },
+   {
+    "family": "Ridderbusch",
+    "given": "I. C."
+   },
+   {
+    "family": "Suerig",
+    "given": "S."
+   },
+   {
+    "family": "Schroeter",
+    "given": "L."
+   },
+   {
+    "family": "Velten-Schurian",
+    "given": "K."
+   },
+   {
+    "family": "Engeli",
+    "given": "S."
+   },
+   {
+    "family": "Witte",
+    "given": "A."
+   },
+   {
+    "family": "Bajbouj",
+    "given": "M."
+   },
+   {
+    "family": "Fallgatter",
+    "given": "A. J."
+   },
+   {
+    "family": "Kahl",
+    "given": "K. G."
+   },
+   {
+    "family": "Kircher",
+    "given": "T."
+   },
+   {
+    "family": "Köhler",
+    "given": "S."
+   },
+   {
+    "family": "Philipsen",
+    "given": "A."
+   },
+   {
+    "family": "Walter",
+    "given": "M."
+   },
+   {
+    "family": "Wolf",
+    "given": "J."
+   },
+   {
+    "family": "Guhn",
+    "given": "A."
+   },
+   {
+    "family": "Schweiger",
+    "given": "U."
+   },
+   {
+    "family": "Hoyer",
+    "given": "J."
+   },
+   {
+    "family": "Gutzmer",
+    "given": "D."
+   },
+   {
+    "family": "Mauersberger",
+    "given": "S."
+   },
+   {
+    "family": "Demir",
+    "given": "S."
+   },
+   {
+    "family": "Stapel",
+    "given": "S."
+   },
+   {
+    "family": "Hallgans",
+    "given": "J."
+   },
+   {
+    "family": "Schüle",
+    "given": "C."
+   },
+   {
+    "family": "Frischholz",
+    "given": "C."
+   },
+   {
+    "family": "Heitland",
+    "given": "I."
+   },
+   {
+    "family": "Rek",
+    "given": "S."
+   },
+   {
+    "family": "Jobst",
+    "given": "A."
+   },
+   {
+    "family": "Kluge",
+    "given": "I."
+   },
+   {
+    "family": "Lux",
+    "given": "S."
+   },
+   {
+    "family": "Opel",
+    "given": "N."
+   },
+   {
+    "family": "Orlowski",
+    "given": "S."
+   },
+   {
+    "family": "Reinert",
+    "given": "C."
+   },
+   {
+    "family": "Voelz",
+    "given": "H."
+   },
+   {
+    "family": "Berwian",
+    "given": "I. M."
+   },
+   {
+    "family": "Frieling",
+    "given": "H."
+   },
+   {
+    "family": "Maier",
+    "given": "H. B."
+   },
+   {
+    "family": "Walter",
+    "given": "H."
+   },
+   {
+    "family": "Fassbinder",
+    "given": "E."
+   },
+   {
+    "family": "Kaiser",
+    "given": "T."
+   },
+   {
+    "family": "Kanter",
+    "given": "J."
+   },
+   {
+    "family": "Swan",
+    "given": "J."
+   },
+   {
+    "family": "Cuijpers",
+    "given": "P."
+   },
+   {
+    "family": "Hautzinger",
+    "given": "M."
+   },
+   {
+    "family": "Sterzer",
+    "given": "P."
    },
    {
     "family": "Padberg",
     "given": "F."
    }
   ],
-  "title": "Efficacy, moderators and mediators of cognitive behavioural analysis system of psychotherapy (CBASP) versus behavioural activation (BA) in persistently depressed treatment-resistant inpatients: study protocol for the multicentre, randomised controlled changePDD trial",
+  "title": "Efficacy, moderators and mediators of cognitive behavioural analysis system of psychotherapy (CBASP) versus behavioural activation (BA) in persistently depressed treatment-resistant inpatients: Study protocol for the multicentre, randomised controlled changePDD trial",
+  "title_translated": null,
+  "language": "en",
   "journal": "BMJ Open",
   "volume": "16",
   "issue": "4",
@@ -2067,6 +2702,8 @@
    }
   ],
   "title": "Associations between maladaptive personality traits and physical health: Results of a cohort study with a large representative sample",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Psychosomatic Research",
   "volume": "204",
   "issue": null,
@@ -2108,6 +2745,8 @@
    }
   ],
   "title": "The good judge of intelligence",
+  "title_translated": null,
+  "language": "en",
   "journal": "Intelligence",
   "volume": "115",
   "issue": null,
@@ -2165,6 +2804,8 @@
    }
   ],
   "title": "Lässt sich Leere messen? Psychometrische Evaluation der deutschen Version der Subjective Emptiness Scale",
+  "title_translated": "Can emptiness be measured? The psychometric evaluation of the German version of the Subjective Emptiness Scale",
+  "language": "de",
   "journal": "Psychotherapie, Psychosomatik, Medizinische Psychologie",
   "volume": "76",
   "issue": "1",
@@ -2222,27 +2863,27 @@
    },
    {
     "family": "Hengartner",
-    "given": "M. P."
+    "given": "Michael P."
    },
    {
     "family": "Hogue",
-    "given": "T. E."
+    "given": "Todd E."
    },
    {
     "family": "Hopwood",
-    "given": "C. J."
+    "given": "Christopher J."
    },
    {
     "family": "Mihura",
-    "given": "J. L."
+    "given": "Joni L."
    },
    {
     "family": "Oltmanns",
-    "given": "T. F."
+    "given": "Thomas F."
    },
    {
     "family": "Paap",
-    "given": "M. C. S."
+    "given": "Muirne C. S."
    },
    {
     "family": "Pedersen",
@@ -2254,7 +2895,7 @@
    },
    {
     "family": "Ringwald",
-    "given": "W. R."
+    "given": "Whitney R."
    },
    {
     "family": "Rossi",
@@ -2265,7 +2906,24 @@
     "given": "J."
    },
    {
-    "ellipsis": true
+    "family": "Sharp",
+    "given": "C."
+   },
+   {
+    "family": "Simonsen",
+    "given": "E."
+   },
+   {
+    "family": "Skodol",
+    "given": "Andrew E."
+   },
+   {
+    "family": "Wright",
+    "given": "Aidan G. C."
+   },
+   {
+    "family": "Zimmerman",
+    "given": "M."
    },
    {
     "family": "Zimmermann",
@@ -2273,6 +2931,8 @@
    }
   ],
   "title": "Revisiting the structure of Diagnostic and Statistical Manual of Mental Disorders, fifth edition, Section II personality disorder criteria using individual participant data meta-analysis",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "17",
   "issue": "1",
@@ -2334,6 +2994,8 @@
    }
   ],
   "title": "The interplay of personality functioning and affect–event dynamics in predicting future impairment and depression: A large mobile mental health ambulatory assessment study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Psychopathology and Clinical Science",
   "volume": "135",
   "issue": "1",
@@ -2383,6 +3045,8 @@
    }
   ],
   "title": "The long-term effectiveness of psychodynamic and analytical psychotherapy in routine care: Results from a naturalistic study over 6 years",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Consulting and Clinical Psychology",
   "volume": "93",
   "issue": "12",
@@ -2428,6 +3092,8 @@
    }
   ],
   "title": "Maladaptive interpersonal patterns in older inpatients with depression",
+  "title_translated": null,
+  "language": "en",
   "journal": "GeroPsych",
   "volume": "38",
   "issue": "4",
@@ -2465,6 +3131,8 @@
    }
   ],
   "title": "Validation of the German version of the Meaning in Life Measure",
+  "title_translated": null,
+  "language": "en",
   "journal": "PLOS ONE",
   "volume": "20",
   "issue": "11",
@@ -2522,6 +3190,8 @@
    }
   ],
   "title": "Clinical utility of the Level of Personality Functioning Scale: A survey of German mental health professionals",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "16",
   "issue": "6",
@@ -2567,6 +3237,8 @@
    }
   ],
   "title": "First impressions count: Therapists’ impression on patients’ motivation and helping alliance predicts psychotherapy dropout",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy Research",
   "volume": "35",
   "issue": "8",
@@ -2604,6 +3276,8 @@
    }
   ],
   "title": "Minimum sampling recommendations for applied ambulatory assessment",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "37",
   "issue": "10",
@@ -2716,6 +3390,8 @@
    }
   ],
   "title": "A hitchhiker’s guide to translation: Ideas for fostering and disseminating (clinical) translational psychology",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Psychologist",
   "volume": "30",
   "issue": "4",
@@ -2769,6 +3445,8 @@
    }
   ],
   "title": "Interpersonal dynamics",
+  "title_translated": null,
+  "language": "en",
   "journal": "Zeitschrift für Klinische Psychologie und Psychotherapie",
   "volume": "54",
   "issue": "3",
@@ -2802,6 +3480,8 @@
    }
   ],
   "title": "Persönlichkeit und Glaubhaftigkeit: Dimensionale Diagnostik problematischer Persönlichkeitsmerkmale für die aussagepsychologische Praxis",
+  "title_translated": "Personality and credibility: Dimensional assessment of maladaptive personality traits for statement validity assessment",
+  "language": "de",
   "journal": "Forensische Psychiatrie, Psychologie, Kriminologie",
   "volume": "19",
   "issue": "3",
@@ -2855,6 +3535,8 @@
    }
   ],
   "title": "From persons to general principles: Methodological decisions for idiographic and nomothetic research",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "39",
   "issue": "4",
@@ -2892,6 +3574,8 @@
    }
   ],
   "title": "Measuring psychopathology in daily life",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology Science",
   "volume": "13",
   "issue": "3",
@@ -2937,6 +3621,8 @@
    }
   ],
   "title": "Validating the Italian version of the Level of Personality Functioning Scale-Brief Form 2.0 (LPFS-BF 2.0): Internal structure, temporal stability and construct validity",
+  "title_translated": null,
+  "language": "en",
   "journal": "Borderline Personality Disorder and Emotion Dysregulation",
   "volume": "12",
   "issue": "1",
@@ -2978,6 +3664,8 @@
    }
   ],
   "title": "Comparing structural models for internalizing pathology: Latent dimensions, classes, or a mix of both?",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Anxiety Disorders",
   "volume": "111",
   "issue": null,
@@ -3043,6 +3731,8 @@
    }
   ],
   "title": "Why do judgments on different person-descriptive attributes correlate with one another? A conceptual analysis with relevance for most psychometric research",
+  "title_translated": null,
+  "language": "en",
   "journal": "Collabra",
   "volume": "11",
   "issue": "1",
@@ -3084,6 +3774,8 @@
    }
   ],
   "title": "Capturing impact messages in parent-child interactions: Adapting and validating the Impact Message Inventory",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Psychological Assessment",
   "volume": "41",
   "issue": "2",
@@ -3121,6 +3813,8 @@
    }
   ],
   "title": "A nuanced perspective on how item features are associated with different forms of agreement",
+  "title_translated": null,
+  "language": "en",
   "journal": "Collabra",
   "volume": "11",
   "issue": "1",
@@ -3178,6 +3872,8 @@
    }
   ],
   "title": "Empirical convergence between Kernberg’s model of personality organization and the Alternative DSM-5 Model for Personality Disorders",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Mental Health",
   "volume": "19",
   "issue": "1",
@@ -3227,6 +3923,8 @@
    }
   ],
   "title": "Our versus their narcissist: Are narcissistic persons more popular in their ingroup than in a competing outgroup?",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Science",
   "volume": "5",
   "issue": null,
@@ -3288,6 +3986,8 @@
    }
   ],
   "title": "Evaluating the psychometric properties of the German Self and Interpersonal Functioning Scale (SIFS)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "106",
   "issue": "6",
@@ -3341,6 +4041,8 @@
    }
   ],
   "title": "Go with your gut! The beneficial mood effects of intuitive decisions",
+  "title_translated": null,
+  "language": "en",
   "journal": "Emotion",
   "volume": "24",
   "issue": "7",
@@ -3406,6 +4108,8 @@
    }
   ],
   "title": "Examining the role of personality functioning in a hierarchical taxonomy of psychopathology using two years of ambulatory assessed data",
+  "title_translated": null,
+  "language": "en",
   "journal": "Translational Psychiatry",
   "volume": "14",
   "issue": "1",
@@ -3455,6 +4159,8 @@
    }
   ],
   "title": "Measuring maladaptive personality traits with the Structured Clinical Interview for DSM-IV Axis II Screening Questionnaire using a common metrics approach",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Mental Health",
   "volume": "18",
   "issue": "3",
@@ -3500,6 +4206,8 @@
    }
   ],
   "title": "Theoretical and empirical integration of ‘dark’ traits and socially aversive personality psychopathology",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "38",
   "issue": "3",
@@ -3541,6 +4249,8 @@
    }
   ],
   "title": "Mindreading measures misread? A multimethod investigation into the validity of self-report and task-based approaches",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "36",
   "issue": "5",
@@ -3590,6 +4300,8 @@
    }
   ],
   "title": "Who gets the credit for success and the blame for failure? On the links between narcissism and self- and group-serving biases",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "38",
   "issue": "3",
@@ -3651,6 +4363,8 @@
    }
   ],
   "title": "Impairments in cognitive and emotional empathy as markers of general versus specific personality pathology",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychopathology",
   "volume": "57",
   "issue": "2",
@@ -3696,6 +4410,8 @@
    }
   ],
   "title": "Development and validation of a German Interpersonal Sensitivities Circumplex (ISC-G): A self-report measure of perceived aversive behaviors of others",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Psychological Assessment",
   "volume": "40",
   "issue": "2",
@@ -3753,6 +4469,8 @@
    }
   ],
   "title": "Do we need a novel framework for classifying psychopathology? A discussion paper",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology in Europe",
   "volume": "5",
   "issue": "4",
@@ -3806,6 +4524,8 @@
    }
   ],
   "title": "Adverse childhood experiences and personality functioning interact substantially in predicting depression, anxiety and somatization",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Mental Health",
   "volume": "17",
   "issue": "3",
@@ -3847,6 +4567,8 @@
    }
   ],
   "title": "Brazilian version of the Level of Personality Functioning Scale-Brief Form 2.0: Evidence of reliability and validity",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psicologia: Teoria e Pesquisa",
   "volume": "39",
   "issue": null,
@@ -3896,6 +4618,8 @@
    }
   ],
   "title": "Evaluating the role of maladaptive personality traits in schema therapy and cognitive behaviour therapy for depression",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Medicine",
   "volume": "53",
   "issue": "10",
@@ -4004,7 +4728,9 @@
     "given": "U."
    }
   ],
-  "title": "Evaluating a multimodal, clinical and work-directed intervention (RTW-PIA) to support sustainable return to work among employees with mental disorders: study protocol of a multicentre, randomised controlled trial",
+  "title": "Evaluating a multimodal, clinical and work-directed intervention (RTW-PIA) to support sustainable return to work among employees with mental disorders: Study protocol of a multicentre, randomised controlled trial",
+  "title_translated": null,
+  "language": "en",
   "journal": "BMC Psychiatry",
   "volume": "23",
   "issue": "1",
@@ -4065,6 +4791,8 @@
    }
   ],
   "title": "Mapping established psychopathology scales onto the Hierarchical Taxonomy of Psychopathology (HiTOP)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Mental Health",
   "volume": "17",
   "issue": "2",
@@ -4118,6 +4846,8 @@
    }
   ],
   "title": "Exploring the predictive validity of personality disorder criteria",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "14",
   "issue": "3",
@@ -4179,6 +4909,8 @@
    }
   ],
   "title": "Reliability, structure, and validity of module I (personality functioning) of the Structured Clinical Interview for the alternative DSM–5 model for personality disorders (SCID-5-AMPD-I)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "14",
   "issue": null,
@@ -4224,6 +4956,8 @@
    }
   ],
   "title": "Intuition and meaning in life in persons with varying levels of depressive symptoms and impairments in personality functioning",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Clinical Psychology",
   "volume": "79",
   "issue": "5",
@@ -4261,6 +4995,8 @@
    }
   ],
   "title": "Development and validation of the Certainty about Mental States Questionnaire (CAMSQ): A self-report measure of mentalizing oneself and others",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "30",
   "issue": "3",
@@ -4298,6 +5034,8 @@
    }
   ],
   "title": "Applying multimodal social relations analyses in personality pathology research",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "14",
   "issue": "1",
@@ -4351,6 +5089,8 @@
    }
   ],
   "title": "Pathological personality in relation to multiple domains of quality of life and impairment: Evidence for the specific relevance of the maladaptive poles of major trait domains",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Psychopathology and Clinical Science",
   "volume": "132",
   "issue": "2",
@@ -4408,6 +5148,8 @@
    }
   ],
   "title": "Validating the German version of the Personality Disorder Severity-ICD-11 Scale using nominal response models",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "35",
   "issue": "3",
@@ -4453,6 +5195,8 @@
    }
   ],
   "title": "How often and why do guilty and innocent suspects confess, deny, or remain silent in police interviews?",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Police and Criminal Psychology",
   "volume": "38",
   "issue": "1",
@@ -4510,6 +5254,8 @@
    }
   ],
   "title": "Das Persönlichkeitsinventar für ICD-11 (PiCD): Reliabilität und Validität der deutschen Version in einer klinischen und nicht-klinischen Stichprobe",
+  "title_translated": "The Personality Inventory for ICD-11 (PiCD): Reliability and validity of the German version in a clinical and non-clinical sample",
+  "language": "de",
   "journal": "Psychotherapie - Psychosomatik - Medizinische Psychologie",
   "volume": "73",
   "issue": "2",
@@ -4587,6 +5333,8 @@
    }
   ],
   "title": "Exploring the latent structure and convergent and incremental validity of the Metacognition Assessment Scale – Abbreviated in a sample of patients with non-affective psychosis",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "105",
   "issue": "1",
@@ -4652,6 +5400,8 @@
    }
   ],
   "title": "Multinational evaluation of the measurement invariance of the Level of Personality Functioning Scale–brief form 2.0: Comparison of student and community samples across seven countries",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "34",
   "issue": "12",
@@ -4701,6 +5451,8 @@
    }
   ],
   "title": "Development and validation of the Inventory of Depression and Anxiety Symptoms–II—German version",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "34",
   "issue": "12",
@@ -4758,6 +5510,8 @@
    }
   ],
   "title": "Future challenges in psychotherapy research for personality disorders",
+  "title_translated": null,
+  "language": "en",
   "journal": "Current Psychiatry Reports",
   "volume": "24",
   "issue": "11",
@@ -4811,6 +5565,8 @@
    }
   ],
   "title": "A DSM-5 AMPD and ICD-11 compatible measure for an early identification of personality disorders in adolescence – LoPF-Q 12-18 latent structure and short form",
+  "title_translated": null,
+  "language": "en",
   "journal": "PLoS ONE",
   "volume": "17",
   "issue": "9",
@@ -4852,6 +5608,8 @@
    }
   ],
   "title": "Changes in the classification of personality disorders: Comparing the DSM–5 Section II personality disorder model to the alternative model for personality disorders using structured clinical interviews",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "13",
   "issue": "5",
@@ -4901,6 +5659,8 @@
    }
   ],
   "title": "A critical evaluation of the Reflective Functioning Questionnaire (RFQ)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "104",
   "issue": "5",
@@ -4946,6 +5706,8 @@
    }
   ],
   "title": "Failure to resolve loss and compromised mentalizing in female inpatients with major depressive disorder",
+  "title_translated": null,
+  "language": "en",
   "journal": "Attachment & Human Development",
   "volume": "24",
   "issue": "4",
@@ -4982,7 +5744,9 @@
     "given": "J."
    }
   ],
-  "title": "Assessing personality change: Introduction to the Special Section",
+  "title": "Assessing personality change: Introduction to the special section",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "104",
   "issue": "4",
@@ -5040,6 +5804,8 @@
    }
   ],
   "title": "BOrderliNe symptoms and suIcidal-related outcomes: proTOcol for a systematic review/meta-analysis and an individual patient data meta-analysis (BONITO study)",
+  "title_translated": null,
+  "language": "en",
   "journal": "BMJ Open",
   "volume": "12",
   "issue": "5",
@@ -5093,6 +5859,8 @@
    }
   ],
   "title": "Dynamic interplay of cognitive functioning and depressive symptoms in patients with Parkinson’s disease",
+  "title_translated": null,
+  "language": "en",
   "journal": "Neuropsychology",
   "volume": "36",
   "issue": "4",
@@ -5146,6 +5914,8 @@
    }
   ],
   "title": "Intensity of treatment as usual and its impact on the effects of face-to-face and internet-based psychotherapy for depression: A preregistered meta-analysis of randomized controlled trials",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy and Psychosomatics",
   "volume": "91",
   "issue": "3",
@@ -5195,6 +5965,8 @@
    }
   ],
   "title": "Insight and outcome in long-term psychotherapies of depression",
+  "title_translated": "Einsicht und Therapieergebnis in Langzeitpsychotherapien der Depression",
+  "language": "de",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "68",
   "issue": "1",
@@ -5236,6 +6008,8 @@
    }
   ],
   "title": "How do personality traits manifest in daily life of older adults?",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Ageing",
   "volume": "19",
   "issue": "1",
@@ -5297,6 +6071,8 @@
    }
   ],
   "title": "Development of a short and ICD-11 compatible measure for DSM-5 maladaptive personality traits using ant colony optimization algorithms",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "29",
   "issue": "3",
@@ -5338,6 +6114,8 @@
    }
   ],
   "title": "Assessing maladaptive personality in the forensic context: Development and validation of the Personality Inventory for DSM-5 Forensic Faceted Brief Form (PID-5-FFBF)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "104",
   "issue": "1",
@@ -5399,6 +6177,8 @@
    }
   ],
   "title": "Development of measures for the Hierarchical Taxonomy of Psychopathology (HiTOP): A collaborative scale development project",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "29",
   "issue": "1",
@@ -5444,6 +6224,8 @@
    }
   ],
   "title": "Developing preliminary scales for assessing the HiTOP detachment spectrum",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "29",
   "issue": "1",
@@ -5497,6 +6279,8 @@
    }
   ],
   "title": "Cognitive remediation therapy in anorexia nervosa—A randomized clinical trial",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Consulting and Clinical Psychology",
   "volume": "89",
   "issue": "10",
@@ -5546,6 +6330,8 @@
    }
   ],
   "title": "The judgment of personality: An overview of current empirical research findings",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Science",
   "volume": "2",
   "issue": null,
@@ -5599,6 +6385,8 @@
    }
   ],
   "title": "Erstellung und Validierung einer Kurzversion des Fragebogens zur Erfassung aversiver und protektiver Kindheitserfahrung (APK-18): Eine Anwendung des Ant Colony Optimization (ACO) Algorithmus",
+  "title_translated": "Development and validation of the short form of the Questionnaire for the Assessment of Adverse and Protective Childhood Experiences (APC)",
+  "language": "de",
   "journal": "Diagnostica",
   "volume": "67",
   "issue": "4",
@@ -5644,6 +6432,8 @@
    }
   ],
   "title": "Investigating the transdiagnostic value of subjective emptiness",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "35",
   "issue": "5",
@@ -5685,6 +6475,8 @@
    }
   ],
   "title": "Die latente Struktur von psychodynamischen und psychologischen Persönlichkeitsmodellen: Eine gemeinsame Untersuchung von OPD-KF, OPD-SFK und BFI",
+  "title_translated": "The latent structure of psychodynamic and psychological personality models: Conjoint investigation of OPD-CQ, OPD-SQS and BFI-2",
+  "language": "de",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "67",
   "issue": "3",
@@ -5737,7 +6529,9 @@
     "given": "B."
    }
   ],
-  "title": "Evaluation of a short version of the Experiences in Close Relationships – Revised questionnaire (ECR-RD8): results from a representative German sample",
+  "title": "Evaluation of a short version of the Experiences in Close Relationships – Revised questionnaire (ECR-RD8): Results from a representative German sample",
+  "title_translated": null,
+  "language": "en",
   "journal": "BMC Psychology",
   "volume": "9",
   "issue": "1",
@@ -5779,6 +6573,8 @@
    }
   ],
   "title": "Correlations between person-descriptive items are predictable from the product of their mid-point-centered social desirability values",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "35",
   "issue": "5",
@@ -5828,6 +6624,8 @@
    }
   ],
   "title": "Die deutsche Version der Level of Personality Functioning Scale-Brief Form 2.0 (LPFS-BF): Faktorenstruktur, konvergente Validität und Normwerte in der Allgemeinbevölkerung",
+  "title_translated": "The German version of the Level of Personality Functioning Scale-Brief Form 2.0 (LPFS-BF): Latent structure, convergent validity and norm values in the general population",
+  "language": "de",
   "journal": "Psychotherapie - Psychosomatik - Medizinische Psychologie",
   "volume": "71",
   "issue": "7",
@@ -5913,6 +6711,8 @@
    }
   ],
   "title": "Personality trait stability and change",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Science",
   "volume": "2",
   "issue": null,
@@ -5970,6 +6770,8 @@
    }
   ],
   "title": "Realness is a core feature of authenticity",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Research in Personality",
   "volume": "92",
   "issue": null,
@@ -6007,6 +6809,8 @@
    }
   ],
   "title": "Who knows best what the next year will hold for you? The validity of direct and personality-based predictions of future life experiences across different perceivers",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "35",
   "issue": "3",
@@ -6056,6 +6860,8 @@
    }
   ],
   "title": "Die deutsche Version des Reflective Functioning Questionnaire (RFQ): Eine teststatistische Überprüfung in der Allgemeinbevölkerung",
+  "title_translated": "The German version of the Reflective Functioning Questionnaire (RFQ): A psychometric evaluation in the general population",
+  "language": "de",
   "journal": "Psychotherapie - Psychosomatik - Medizinische Psychologie",
   "volume": "71",
   "issue": "3-4",
@@ -6153,6 +6959,8 @@
    }
   ],
   "title": "Efficacy and moderators of internet-based interventions in adults with subthreshold depression: An individual participant data meta-analysis of randomized controlled trials",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy and Psychosomatics",
   "volume": "90",
   "issue": "2",
@@ -6234,6 +7042,8 @@
    }
   ],
   "title": "A bifactor model of personality organization",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "103",
   "issue": "2",
@@ -6274,7 +7084,9 @@
     "given": "C."
    }
   ],
-  "title": "Screening accuracy of a 14-day smartphone ambulatory assessment of depression symptoms and mood dynamics in a general population sample: comparison with the PHQ-9 depression screening",
+  "title": "Screening accuracy of a 14-day smartphone ambulatory assessment of depression symptoms and mood dynamics in a general population sample: Comparison with the PHQ-9 depression screening",
+  "title_translated": null,
+  "language": "en",
   "journal": "PLOS ONE",
   "volume": "16",
   "issue": null,
@@ -6320,6 +7132,8 @@
    }
   ],
   "title": "How guilty and innocent suspects perceive the police and themselves: Suspect interviews in Germany",
+  "title_translated": null,
+  "language": "en",
   "journal": "Legal and Criminological Psychology",
   "volume": "26",
   "issue": "1",
@@ -6376,7 +7190,9 @@
     "given": "M."
    }
   ],
-  "title": "Maternal early life maltreatment and psychopathology affect the next generation: alterations in post awakening cortisol levels of primary school-aged children",
+  "title": "Maternal early life maltreatment and psychopathology affect the next generation: Alterations in post awakening cortisol levels of primary school-aged children",
+  "title_translated": null,
+  "language": "en",
   "journal": "Developmental Psychobiology",
   "volume": "63",
   "issue": "1",
@@ -6430,6 +7246,8 @@
    }
   ],
   "title": "Intuitive judgments in depression and the role of processing fluency and affect: A preregistrered replication study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology in Europe",
   "volume": "2",
   "issue": "4",
@@ -6507,6 +7325,8 @@
    }
   ],
   "title": "Bottom up construction of a personality taxonomy",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Psychological Assessment",
   "volume": "36",
   "issue": "6",
@@ -6596,6 +7416,8 @@
    }
   ],
   "title": "Descriptive, predictive and explanatory personality research: Different goals, different approaches, but a shared need to move beyond the Big Few traits",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "34",
   "issue": "6",
@@ -6649,6 +7471,8 @@
    }
   ],
   "title": "Indicators of affect dynamics: Structure, reliability, and personality correlates",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "34",
   "issue": "6",
@@ -6766,6 +7590,8 @@
    }
   ],
   "title": "Using the hierarchical taxonomy of psychopathology to inform psychotherapy",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Psychotherapy Integration",
   "volume": "30",
   "issue": "4",
@@ -6811,6 +7637,8 @@
    }
   ],
   "title": "Further validation of the response inconsistency scale for the Personality Inventory for DSM-5",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "102",
   "issue": "6",
@@ -6868,6 +7696,8 @@
    }
   ],
   "title": "A psychometric evaluation of the Standardized Assessment of Severity of Personality Disorder (SASPD) in clinical and non-clinical German samples",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "32",
   "issue": "10",
@@ -6905,6 +7735,8 @@
    }
   ],
   "title": "Ödipus vs. Big-Five: Kann eine psychoanalytisch fundierte Persönlichkeitsdiagnostik einen inkrementellen Beitrag über die Big-Five-Persönlichkeitsfacetten hinaus zur Vorhersage von psychischer Gesundheit und Zufriedenheit am Arbeitsplatz liefern?",
+  "title_translated": "Oedipus vs. Big-Five: Do psychoanalytically based assessments of internal conflicts provide incremental validity over the Big-Five personality facets for the prediction of employees' mental health and job satisfaction?",
+  "language": "de",
   "journal": "Zeitschrift für Arbeits- und Organisationspsychologie",
   "volume": "64",
   "issue": "4",
@@ -6958,6 +7790,8 @@
    }
   ],
   "title": "Interindividual differences in treatment effects based on structural equation models with latent variables: An EffectLiteR tutorial",
+  "title_translated": null,
+  "language": "en",
   "journal": "Structural Equation Modeling: A Multidisciplinary Journal",
   "volume": "27",
   "issue": "5",
@@ -7063,6 +7897,8 @@
    }
   ],
   "title": "International assessment of DSM-5 and ICD-11 personality disorder traits: Toward a common nosology in DSM-5.1",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychopathology",
   "volume": "53",
   "issue": "3-4",
@@ -7112,6 +7948,8 @@
    }
   ],
   "title": "A common metric for self-reported severity of personality disorder",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychopathology",
   "volume": "53",
   "issue": "3-4",
@@ -7173,6 +8011,8 @@
    }
   ],
   "title": "Frequency and duration of daily smartphone usage in relation to personality traits",
+  "title_translated": null,
+  "language": "en",
   "journal": "Digital Psychology",
   "volume": "1",
   "issue": null,
@@ -7254,6 +8094,8 @@
    }
   ],
   "title": "Longitudinal experience-wide association studies: A framework for studying personality change",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "34",
   "issue": "3",
@@ -7311,6 +8153,8 @@
    }
   ],
   "title": "What data are smartphone users willing to share with researchers? Designing and evaluating a privacy model for mobile data collection apps",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Ambient Intelligence and Humanized Computing",
   "volume": "11",
   "issue": "6",
@@ -7356,6 +8200,8 @@
    }
   ],
   "title": "The effects of stress beliefs on daily affective stress responses",
+  "title_translated": null,
+  "language": "en",
   "journal": "Annals of Behavioral Medicine",
   "volume": "54",
   "issue": "4",
@@ -7401,6 +8247,8 @@
    }
   ],
   "title": "Predictors of psychoanalytic technique: Results from a naturalistic longitudinal study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychoanalytic Psychology",
   "volume": "37",
   "issue": "2",
@@ -7446,6 +8294,8 @@
    }
   ],
   "title": "Shame behind the corner? A daily diary investigation of pathological narcissism",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Research in Personality",
   "volume": "85",
   "issue": null,
@@ -7487,6 +8337,8 @@
    }
   ],
   "title": "Differential associations of knowing and liking with accuracy and positivity bias in person perception",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality and Social Psychology",
   "volume": "118",
   "issue": "1",
@@ -7532,6 +8384,8 @@
    }
   ],
   "title": "Is countertransference a valid source of clinical information? Investigating emotional responses to audiotaped psychotherapy sessions",
+  "title_translated": null,
+  "language": "en",
   "journal": "Bulletin of the Menninger Clinic",
   "volume": "83",
   "issue": "4",
@@ -7617,6 +8471,8 @@
    }
   ],
   "title": "The policy relevance of personality traits",
+  "title_translated": null,
+  "language": "en",
   "journal": "American Psychologist",
   "volume": "74",
   "issue": "9",
@@ -7650,6 +8506,8 @@
    }
   ],
   "title": "Applied ambulatory assessment: Integrating idiographic and nomothetic principles of measurement",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "31",
   "issue": "12",
@@ -7807,6 +8665,8 @@
    }
   ],
   "title": "Integrating the Hierarchical Taxonomy of Psychopathology (HiTOP) into clinical practice",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Consulting and Clinical Psychology",
   "volume": "87",
   "issue": "12",
@@ -7868,6 +8728,8 @@
    }
   ],
   "title": "The latent structure of interpersonal problems: Validity of dimensional, categorical and hybrid models",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Abnormal Psychology",
   "volume": "128",
   "issue": "8",
@@ -7913,6 +8775,8 @@
    }
   ],
   "title": "A brief but comprehensive review of research on the Alternative DSM-5 Model for Personality Disorders",
+  "title_translated": null,
+  "language": "en",
   "journal": "Current Psychiatry Reports",
   "volume": "21",
   "issue": "9",
@@ -7958,6 +8822,8 @@
    }
   ],
   "title": "It was intuitive, and it felt good: A daily diary study on how people feel when making decisions",
+  "title_translated": null,
+  "language": "en",
   "journal": "Cognition and Emotion",
   "volume": "33",
   "issue": null,
@@ -8123,6 +8989,8 @@
    }
   ],
   "title": "Criterion A of the AMPD in HiTOP",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "101",
   "issue": "4",
@@ -8312,6 +9180,8 @@
    }
   ],
   "title": "A hierarchical taxonomy of psychopathology can transform mental health research",
+  "title_translated": null,
+  "language": "en",
   "journal": "Perspectives on Psychological Science",
   "volume": "14",
   "issue": null,
@@ -8369,6 +9239,8 @@
    }
   ],
   "title": "Integrating structure and dynamics in personality assessment: First steps toward the development and validation of a personality dynamics diary",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "31",
   "issue": "4",
@@ -8434,6 +9306,8 @@
    }
   ],
   "title": "Baseline predictors for progression 4 years after Parkinson’s disease diagnosis in the De Novo Parkinson Cohort (DeNoPa)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Movement Disorders",
   "volume": "34",
   "issue": "1",
@@ -8491,6 +9365,8 @@
    }
   ],
   "title": "Patient characteristics in psychodynamic psychotherapies",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychoanalytic Psychology",
   "volume": "36",
   "issue": "1",
@@ -8544,6 +9420,8 @@
    }
   ],
   "title": "A randomized controlled trial of cognitive-behavioral therapy for depression with integrated techniques from emotion-focused and exposure therapies",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy Research",
   "volume": "29",
   "issue": "1",
@@ -8601,6 +9479,8 @@
    }
   ],
   "title": "Comparison of the Structured DSM-5 Clinical Interview for the Level of Personality Functioning Scale with the Structured Interview of Personality Organization",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "100",
   "issue": "6",
@@ -8638,6 +9518,8 @@
    }
   ],
   "title": "Introduction to the special series on the personality functioning component of the Alternative DSM–5 Model for Personality Disorders",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "100",
   "issue": "6",
@@ -8679,6 +9561,8 @@
    }
   ],
   "title": "Substance and evaluation in personality disorder diagnoses",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "32",
   "issue": "6",
@@ -8732,6 +9616,8 @@
    }
   ],
   "title": "Emotionally aligned: Preliminary results on the effects of a mindfulness-based intervention for depression on congruence between implicit and explicit mood",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology & Psychotherapy",
   "volume": "25",
   "issue": "6",
@@ -8789,6 +9675,8 @@
    }
   ],
   "title": "Der OPD-Konfliktfragebogen",
+  "title_translated": "The OPD conflict questionnaire",
+  "language": "de",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "64",
   "issue": "4",
@@ -9034,6 +9922,8 @@
    }
   ],
   "title": "Progress in achieving quantitative classification of psychopathology",
+  "title_translated": null,
+  "language": "en",
   "journal": "World Psychiatry",
   "volume": "17",
   "issue": "3",
@@ -9071,6 +9961,8 @@
    }
   ],
   "title": "Psychoanalytic techniques in different psychoanalytically oriented psychotherapies: An analysis of therapists‘ self-reports",
+  "title_translated": null,
+  "language": "en",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "64",
   "issue": "3",
@@ -9112,6 +10004,8 @@
    }
   ],
   "title": "Dimensionale Ansätze zur Diagnostik von Antisozialer Persönlichkeitsstörung und Psychopathie",
+  "title_translated": "Dimensional approaches to the assessment of antisocial personality disorder and psychopathy",
+  "language": "de",
   "journal": "Forensische Psychiatrie, Psychologie, Kriminologie",
   "volume": "12",
   "issue": "3",
@@ -9169,6 +10063,8 @@
    }
   ],
   "title": "Context data categories and privacy model for mobile data collection apps",
+  "title_translated": null,
+  "language": "en",
   "journal": "Procedia Computer Science",
   "volume": "134",
   "issue": null,
@@ -9214,6 +10110,8 @@
    }
   ],
   "title": "Students’ exploration strategies in complex problem environments: A latent class approach",
+  "title_translated": null,
+  "language": "en",
   "journal": "Computers & Education",
   "volume": "126",
   "issue": null,
@@ -9259,6 +10157,8 @@
    }
   ],
   "title": "Polysomnographic findings in restless legs syndrome (RLS) patients with severe augmentation",
+  "title_translated": null,
+  "language": "en",
   "journal": "Sleep Medicine",
   "volume": "48",
   "issue": null,
@@ -9315,7 +10215,9 @@
     "given": "J."
    }
   ],
-  "title": "TYDR – Track Your Daily Routine: Android App for Tracking Smartphone Sensor and Usage Data",
+  "title": "TYDR – Track Your Daily Routine: Android app for tracking smartphone sensor and usage data",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -9361,6 +10263,8 @@
    }
   ],
   "title": "Same same but different: Das Potential der Operationalisierten Psychodynamischen Diagnostik für ein differenziertes Verständnis von Persönlichkeitsstörungen",
+  "title_translated": "Same same but different: The potential of the Operationalized Psychodynamic Diagnosis for a differentiated understanding of personality disorders",
+  "language": "de",
   "journal": "Zeitschrift für Psychiatrie, Psychologie und Psychotherapie",
   "volume": "66",
   "issue": "2",
@@ -9406,6 +10310,8 @@
    }
   ],
   "title": "Efficacy and moderators of psychological interventions in treating subclinical symptoms of depression and preventing major depressive disorder onsets: Protocol for an individual patient data meta-analysis of randomised controlled trials",
+  "title_translated": null,
+  "language": "en",
   "journal": "BMJ Open",
   "volume": "8",
   "issue": "3",
@@ -9455,6 +10361,8 @@
    }
   ],
   "title": "Patientencharakteristika in psychoanalytischen Ausbildungsambulanzen und Praxen",
+  "title_translated": "Patient characteristics in psychoanalytic training outpatient clinics and private practices",
+  "language": "de",
   "journal": "Forum der Psychoanalyse",
   "volume": "34",
   "issue": "1",
@@ -9540,6 +10448,8 @@
    }
   ],
   "title": "Childhood maltreatment in women with borderline personality disorder, chronic depression, episodic depression, and in healthy controls",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy and Psychosomatics",
   "volume": "87",
   "issue": "1",
@@ -9581,6 +10491,8 @@
    }
   ],
   "title": "The effect of dislike on accuracy and bias in person perception",
+  "title_translated": null,
+  "language": "en",
   "journal": "Social Psychological and Personality Science",
   "volume": "9",
   "issue": "1",
@@ -9638,6 +10550,8 @@
    }
   ],
   "title": "Psychometric evaluation of the Temporal Experience of Pleasure Scale (TEPS) in a German sample",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychiatry Research",
   "volume": "260",
   "issue": null,
@@ -9679,6 +10593,8 @@
    }
   ],
   "title": "Beeinflusst das Strukturniveau den Erfolg tagesklinischer Behandlung? Ergebnisse einer Längsschnittuntersuchung",
+  "title_translated": "Does personality organization influence day clinic treatment success? Results of a longitudinal study",
+  "language": "de",
   "journal": "Psychotherapie, Psychosomatik, Medizinische Psychologie",
   "volume": "67",
   "issue": "11",
@@ -9716,6 +10632,8 @@
    }
   ],
   "title": "Change in personality functioning during psychotherapy for depression predicts long-term outcome",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychoanalytic Psychology",
   "volume": "34",
   "issue": "4",
@@ -9757,6 +10675,8 @@
    }
   ],
   "title": "Seeing is knowing: On the predictive accuracy of self- and informant reports for prosocial and moral behaviors",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "31",
   "issue": "4",
@@ -9818,6 +10738,8 @@
    }
   ],
   "title": "Does tinnitus depend on time-of-day? An ecological momentary assessment study with the “TrackYourTinnitus” application",
+  "title_translated": null,
+  "language": "en",
   "journal": "Frontiers in Aging Neuroscience",
   "volume": "9",
   "issue": null,
@@ -9891,6 +10813,8 @@
    }
   ],
   "title": "Interpersonelles Integratives Modellprojekt für Geflüchtete mit psychischen Störungen: Vorstellung des Projekts und erster Ergebnisse zu „Feasibility“ und Outcome",
+  "title_translated": "Interpersonal integrative pilot project for refugees with mental disorders: Presentation of the project and initial results on feasibility and outcome",
+  "language": "de",
   "journal": "Psychotherapeut",
   "volume": "62",
   "issue": "4",
@@ -9936,6 +10860,8 @@
    }
   ],
   "title": "Self-reported interpersonal problems and impact messages as perceived by significant others are differentially associated with the process and outcome of depression therapy",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Counseling Psychology",
   "volume": "64",
   "issue": "4",
@@ -9976,7 +10902,9 @@
     "given": "C."
    }
   ],
-  "title": "Therapist effects on outcome and alliance in inpatient psychotherapy: the contribution of patients' symptom severity",
+  "title": "Therapist effects on outcome and alliance in inpatient psychotherapy: The contribution of patients' symptom severity",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy",
   "volume": "54",
   "issue": "2",
@@ -10022,6 +10950,8 @@
    }
   ],
   "title": "First-person pronoun use in spoken language as a predictor of future depressive symptoms: Preliminary evidence from a clinical sample of depressed patients",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology & Psychotherapy",
   "volume": "24",
   "issue": "2",
@@ -10071,6 +11001,8 @@
    }
   ],
   "title": "Exploring occasion specificity in the assessment of DSM-5 maladaptive personality traits: A latent state-trait analysis",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Psychological Assessment",
   "volume": "33",
   "issue": "1",
@@ -10104,6 +11036,8 @@
    }
   ],
   "title": "Beyond description in interpersonal construct validation: Methodological advances in the circumplex structural summary approach",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "24",
   "issue": "1",
@@ -10141,6 +11075,8 @@
    }
   ],
   "title": "Toward a shared understanding of important consequences of personality",
+  "title_translated": null,
+  "language": "en",
   "journal": "Review of General Psychology",
   "volume": "20",
   "issue": "4",
@@ -10190,6 +11126,8 @@
    }
   ],
   "title": "Tägliches Erleben im stationären Setting: Eine Tagebuchstudie zum Einfluss psychoanalytisch-interaktioneller Gruppentherapie",
+  "title_translated": "Daily experiences in an inpatient setting: A daily diary study exploring the effects of psychoanalytic-interactional group therapy",
+  "language": "de",
   "journal": "Psychodynamische Psychotherapie",
   "volume": "15",
   "issue": null,
@@ -10246,7 +11184,9 @@
     "given": "C."
    }
   ],
-  "title": "Clinically relevant cut-off values for the parkinson's disease sleep scale-2 (PDSS-2): a validation study",
+  "title": "Clinically relevant cut-off values for the Parkinson's Disease Sleep Scale-2 (PDSS-2): A validation study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Sleep Medicine",
   "volume": "24",
   "issue": null,
@@ -10292,6 +11232,8 @@
    }
   ],
   "title": "The evolution of rapid eye movement sleep behavior disorder in early Parkinson’s disease",
+  "title_translated": null,
+  "language": "en",
   "journal": "Sleep",
   "volume": "39",
   "issue": "9",
@@ -10349,6 +11291,8 @@
    }
   ],
   "title": "A comparison of psychoanalytic therapy and cognitive behavioral therapy for anxiety (panic/agoraphobia) and personality disorders (APD study): Presentation of the RCT study design",
+  "title_translated": null,
+  "language": "en",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "62",
   "issue": "3",
@@ -10426,6 +11370,8 @@
    }
   ],
   "title": "Monitoring of 30 marker candidates in early Parkinson disease as progression markers",
+  "title_translated": null,
+  "language": "en",
   "journal": "Neurology",
   "volume": "87",
   "issue": "2",
@@ -10467,6 +11413,8 @@
    }
   ],
   "title": "Quantifying the association of self-enhancement bias with self-ratings of personality and life satisfaction",
+  "title_translated": null,
+  "language": "en",
   "journal": "Assessment",
   "volume": "23",
   "issue": "5",
@@ -10516,6 +11464,8 @@
    }
   ],
   "title": "Written on the face: Self- and expert-rated impairments in personality functioning are differently related to the expression of disgust toward an interviewer",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "30",
   "issue": "3",
@@ -10553,6 +11503,8 @@
    }
   ],
   "title": "Outcome trajectories and mediation in psychotherapeutic treatments of major depression",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of the American Psychoanalytic Association",
   "volume": "64",
   "issue": "2",
@@ -10606,6 +11558,8 @@
    }
   ],
   "title": "Is it all about the higher dose? Why psychoanalytic psychotherapy is an effective treatment for major depression",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology & Psychotherapy",
   "volume": "22",
   "issue": "6",
@@ -10663,6 +11617,8 @@
    }
   ],
   "title": "Facial affective behavior in mental disorder",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Nonverbal Behavior",
   "volume": "39",
   "issue": "4",
@@ -10720,6 +11676,8 @@
    }
   ],
   "title": "Me, myself, and I: Self-referent word use as an indicator of self-focused attention and its link to depression and anxiety",
+  "title_translated": null,
+  "language": "en",
   "journal": "Frontiers in Psychology",
   "volume": "6",
   "issue": null,
@@ -10761,6 +11719,8 @@
    }
   ],
   "title": "The associations of trait self-compassion and global self-esteem with daily affect and stress reactivity: A smartphone study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Individual Differences",
   "volume": "87",
   "issue": null,
@@ -10822,6 +11782,8 @@
    }
   ],
   "title": "Transference-focused psychotherapy for borderline personality disorder: Change in reflective function",
+  "title_translated": null,
+  "language": "en",
   "journal": "British Journal of Psychiatry",
   "volume": "207",
   "issue": "2",
@@ -10871,6 +11833,8 @@
    }
   ],
   "title": "The latent structure of personality functioning: Investigating Criterion A from the Alternative Model for Personality Disorders in DSM-5",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Abnormal Psychology",
   "volume": "124",
   "issue": "3",
@@ -10912,6 +11876,8 @@
    }
   ],
   "title": "Connecting personality structure and dynamics: Towards a more evidence based and clinically useful diagnostic scheme",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "29",
   "issue": "4",
@@ -10949,6 +11915,8 @@
    }
   ],
   "title": "Alternatives DSM-5 Modell zur Klassifikation von Persönlichkeitsstörungen: Bezüge zu psychodynamischer und verhaltenstherapeutischer Diagnostik",
+  "title_translated": "Alternative DSM-5 model for the classification of personality disorder: Links to assessment approaches in psychodynamic and behavior therapy",
+  "language": "de",
   "journal": "Psychotherapeut",
   "volume": "60",
   "issue": "4",
@@ -11006,6 +11974,8 @@
    }
   ],
   "title": "Rolle der Bezugstherapeuten in der stationären Psychotherapie: Klinische Beobachtungsstudie zur Bedeutung für den symptombezogenen Behandlungserfolg",
+  "title_translated": "Role of relational therapists in inpatient psychotherapy: Clinical observational study on the importance for symptom-related treatment outcome",
+  "language": "de",
   "journal": "Psychotherapeut",
   "volume": "60",
   "issue": "4",
@@ -11067,6 +12037,8 @@
    }
   ],
   "title": "Preliminary evidence for a nexus between rumination, behavioural avoidance, motive satisfaction, and depression",
+  "title_translated": null,
+  "language": "en",
   "journal": "Clinical Psychology & Psychotherapy",
   "volume": "22",
   "issue": "3",
@@ -11108,6 +12080,8 @@
    }
   ],
   "title": "A model of “substance” and “evaluation” in person judgments",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Research in Personality",
   "volume": "57",
   "issue": null,
@@ -11149,6 +12123,8 @@
    }
   ],
   "title": "The temporal dynamics of cognitive reactivity and their association with the depression risk: An exploratory study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychopathology",
   "volume": "48",
   "issue": "2",
@@ -11190,6 +12166,8 @@
    }
   ],
   "title": "Normierung der deutschsprachigen 16-Item-Version des Inventars der Persönlichkeitsorganisation (IPO-16)",
+  "title_translated": "Standardization of a German 16-item-version of the Inventory of Personality Organization (IPO-16)",
+  "language": "de",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "61",
   "issue": "1",
@@ -11243,6 +12221,8 @@
    }
   ],
   "title": "Der OPD-Strukturfragebogen erfasst die allgemeinen Merkmale einer Persönlichkeitsstörung",
+  "title_translated": "The OPD Structure Questionnaire captures the general features of personality disorder",
+  "language": "de",
   "journal": "Psychotherapie, Psychosomatik, Medizinische Psychologie",
   "volume": "65",
   "issue": "2",
@@ -11304,6 +12284,8 @@
    }
   ],
   "title": "Overcoming treatment-resistance in chronic depression: A pilot study on outcome and feasibility of the Cognitive Behavioral Analysis System of Psychotherapy as an inpatient treatment program",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy and Psychosomatics",
   "volume": "84",
   "issue": "1",
@@ -11361,6 +12343,8 @@
    }
   ],
   "title": "Interpersonal problems, dependency and self-criticism in major depressive disorder",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Clinical Psychology",
   "volume": "71",
   "issue": "1",
@@ -11394,6 +12378,8 @@
    }
   ],
   "title": "Diagnostik von Persönlichkeitsstörungen – alles auf Anfang?",
+  "title_translated": "Assessment of personality disorders: Back to square one?",
+  "language": "de",
   "journal": "Report Psychologie",
   "volume": "39",
   "issue": null,
@@ -11431,6 +12417,8 @@
    }
   ],
   "title": "Traumatisierungen in der Entwicklung: Unterschiedliche Verläufe stationärer Psychotherapie bei jugendlichen Patienten mit und ohne Traumatisierung",
+  "title_translated": "Developmental trauma – differences between the course of inpatient treatment in adolescent patients with or without trauma history",
+  "language": "de",
   "journal": "Psychotherapie, Psychosomatik, Medizinische Psychologie",
   "volume": "64",
   "issue": "8",
@@ -11500,6 +12488,8 @@
    }
   ],
   "title": "The structure and correlates of self-reported DSM-5 maladaptive personality traits: Findings from two German-speaking samples",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "28",
   "issue": "4",
@@ -11549,6 +12539,8 @@
    }
   ],
   "title": "Ein Vergleich verschiedener Kurzversionen des Depressive Experiences Questionnaire (DEQ) zur Erhebung von Selbstkritik und Abhängigkeit",
+  "title_translated": "A comparison of different short-versions of the Depressive Experiences Questionnaire (DEQ) for the assessment of self-criticism and dependency",
+  "language": "de",
   "journal": "Diagnostica",
   "volume": "60",
   "issue": "3",
@@ -11602,6 +12594,8 @@
    }
   ],
   "title": "Assessing DSM-5 Level of Personality Functioning from videotaped clinical interviews: A pilot study with untrained and clinically inexperienced students",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "96",
   "issue": "4",
@@ -11651,6 +12645,8 @@
    }
   ],
   "title": "Maladaptive Persönlichkeitseigenschaften gemäß DSM-5: Zusammenhänge mit psychischer Belastung und ICD-10 Diagnosen in einer klinischen Stichprobe",
+  "title_translated": "Maladaptive personality traits according to DSM-5: Associations with distress and ICD-10 diagnoses in a clinical sample",
+  "language": "de",
   "journal": "Persönlichkeitsstörungen: Theorie und Therapie",
   "volume": "18",
   "issue": null,
@@ -11704,6 +12700,8 @@
    }
   ],
   "title": "Measuring depression with a well-being index: Further evidence for the validity of the WHO Well-Being Index (WHO-5) as a measure of the severity of depression",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Affective Disorders",
   "volume": "156",
   "issue": null,
@@ -11749,6 +12747,8 @@
    }
   ],
   "title": "Der Beziehungsmuster-Q-Sort (OPD-BQS): Ein Selbsteinschätzungsinstrument zur Erfassung von dysfunktionalen Beziehungsmustern auf Grundlage der Operationalisierten Psychodynamischen Diagnostik",
+  "title_translated": "Maladaptive Interpersonal Patterns Q-Sort (MIPQS): A self-report method for assessing maladaptive interpersonal patterns based on Operationalized Psychodynamic Diagnosis",
+  "language": "de",
   "journal": "Zeitschrift für Psychiatrie, Psychologie und Psychotherapie",
   "volume": "62",
   "issue": "1",
@@ -11798,6 +12798,8 @@
    }
   ],
   "title": "Positive self-regard and claim to leadership: Two fundamental forms of self-evaluation",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "27",
   "issue": "6",
@@ -11843,6 +12845,8 @@
    }
   ],
   "title": "Attachment-related mentalization moderates the relationship between psychopathic traits and proactive aggression in adolescence",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Abnormal Child Psychology",
   "volume": "41",
   "issue": "6",
@@ -11892,6 +12896,8 @@
    }
   ],
   "title": "Persönlichkeitsdiagnostik im DSM-5",
+  "title_translated": "Personality assessment in DSM-5",
+  "language": "de",
   "journal": "Psychotherapeut",
   "volume": "58",
   "issue": "5",
@@ -11937,6 +12943,8 @@
    }
   ],
   "title": "The relationship of introject affiliation and personal therapy to trainee self-efficacy: A longitudinal study among psychotherapy trainees",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychotherapy",
   "volume": "50",
   "issue": "2",
@@ -11974,6 +12982,8 @@
    }
   ],
   "title": "\"Are we talking about the same person here?\" Inter-rater agreement in judgments of personality varies dramatically with how much the perceivers like the targets",
+  "title_translated": null,
+  "language": "en",
   "journal": "Social Psychological and Personality Science",
   "volume": "4",
   "issue": "4",
@@ -12023,6 +13033,8 @@
    }
   ],
   "title": "Internal structure of the Reflective Functioning Scale",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychological Assessment",
   "volume": "25",
   "issue": "1",
@@ -12068,6 +13080,8 @@
    }
   ],
   "title": "The way we refer to ourselves reflects how we relate to others: Associations between first-person pronoun use and interpersonal problems",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Research in Personality",
   "volume": "47",
   "issue": "3",
@@ -12141,6 +13155,8 @@
    }
   ],
   "title": "Validierung einer deutschsprachigen 16-Item-Version des Inventars der Persönlichkeitsorganisation (IPO-16)",
+  "title_translated": "Validity of a German 16-item-version of the Inventory of Personality Organization (IPO-16)",
+  "language": "de",
   "journal": "Diagnostica",
   "volume": "59",
   "issue": "1",
@@ -12190,6 +13206,8 @@
    }
   ],
   "title": "Assessing the level of structural integration using Operationalized Psychodynamic Diagnosis (OPD): Implications for DSM-5",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Assessment",
   "volume": "94",
   "issue": "5",
@@ -12231,6 +13249,8 @@
    }
   ],
   "title": "Comparison of cognitive-behavior therapy with psychoanalytic and psychodynamic therapy for depressed patients: A three-year follow-up study",
+  "title_translated": null,
+  "language": "en",
   "journal": "Zeitschrift für Psychosomatische Medizin und Psychotherapie",
   "volume": "58",
   "issue": "3",
@@ -12284,6 +13304,8 @@
    }
   ],
   "title": "Mood regulation and cognitive reactivity in depression vulnerability",
+  "title_translated": null,
+  "language": "en",
   "journal": "Cognitive Therapy and Research",
   "volume": "36",
   "issue": "6",
@@ -12353,6 +13375,8 @@
    }
   ],
   "title": "Wie lässt sich der Einfluss von Kultur auf Erleben und Verhalten messen? Konzeptuelle und empirische Einführung einer multidimensionalen Kultur-Fragebogenbatterie",
+  "title_translated": "Measuring the influence of culture on mental processes and behaviour: A conceptual and empirical introduction of a multi-dimensional questionnaire on cultural variables",
+  "language": "de",
   "journal": "Diagnostica",
   "volume": "58",
   "issue": "2",
@@ -12386,6 +13410,8 @@
    }
   ],
   "title": "An integrative conceptual framework for assessing personality and personality pathology",
+  "title_translated": null,
+  "language": "en",
   "journal": "Review of General Psychology",
   "volume": "15",
   "issue": "4",
@@ -12419,6 +13445,8 @@
    }
   ],
   "title": "Personality pathology",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12452,6 +13480,8 @@
    }
   ],
   "title": "Incremental validity of personality functioning and personality traits: Current insights and future directions",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12485,6 +13515,8 @@
    }
   ],
   "title": "Dimensionale Diagnostik von Persönlichkeitsstörungen",
+  "title_translated": "Dimensional assessment of personality disorders",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12522,6 +13554,8 @@
    }
   ],
   "title": "Beziehungsdiagnostik",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12583,6 +13617,8 @@
    }
   ],
   "title": "The Hierarchical Taxonomy of Psychopathology (HiTOP) approach to assessment: Summary of the first phase of the HiTOP Self-Report measure development project",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12620,6 +13656,8 @@
    }
   ],
   "title": "The DSM-5 level of personality functioning scale",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12665,6 +13703,8 @@
    }
   ],
   "title": "The DSM-5 maladaptive trait model for personality disorders",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12698,6 +13738,8 @@
    }
   ],
   "title": "Angstproblematiken: Dimensionale Betrachtung und Einbettung in die Persönlichkeit",
+  "title_translated": "Anxiety problems: Dimensional perspective and embedding in personality",
+  "language": "de",
   "journal": "PiD - Psychotherapie im Dialog",
   "volume": "23",
   "issue": null,
@@ -12739,6 +13781,8 @@
    }
   ],
   "title": "The core self/other dimension of personality functioning",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12772,6 +13816,8 @@
    }
   ],
   "title": "Klinische Persönlichkeitsdiagnostik anhand eines standardisierten Tagebuchs",
+  "title_translated": "Clinical personality assessment using a standardized daily diary",
+  "language": "de",
   "journal": "Ärztliche Psychotherapie",
   "volume": "14",
   "issue": null,
@@ -12805,6 +13851,8 @@
    }
   ],
   "title": "Diagnostische Verfahren zum alternativen DSM-5-Modell",
+  "title_translated": "Assessment instruments based on the Alternative DSM-5 Model",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12837,7 +13885,9 @@
     "given": "J."
    }
   ],
-  "title": "Der Übergang zu einem dimensionalen Modell: das alternative DSM-5-Modell",
+  "title": "Der Übergang zu einem dimensionalen Modell: Das alternative DSM-5-Modell",
+  "title_translated": "Transitioning to a dimensional model: The Alternative DSM-5 Model",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12875,6 +13925,8 @@
    }
   ],
   "title": "Beziehungsdiagnostik",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12916,6 +13968,8 @@
    }
   ],
   "title": "Personality and depression",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12953,6 +14007,8 @@
    }
   ],
   "title": "Personality pathology",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -12998,6 +14054,8 @@
    }
   ],
   "title": "Berufliche Eignungstests",
+  "title_translated": "Occupational aptitude tests",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -13031,6 +14089,8 @@
    }
   ],
   "title": "Diagnostik von Persönlichkeitsstörungen und die Erweiterungen nach DSM-5",
+  "title_translated": "Assessment of personality disorders and the extensions in DSM-5",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -13072,6 +14132,8 @@
    }
   ],
   "title": "Inventar der Persönlichkeitsorganisation",
+  "title_translated": "Inventory of Personality Organization",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -13105,6 +14167,8 @@
    }
   ],
   "title": "At the nexus of science and practice: Answering basic clinical questions in personality disorder assessment and diagnosis with quantitative modeling techniques",
+  "title_translated": null,
+  "language": "en",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -13134,6 +14198,8 @@
    }
   ],
   "title": "Paradigmenwechsel in der Klassifikation von Persönlichkeitsstörungen: Die neuen Modelle in DSM-5 und ICD-11",
+  "title_translated": "Paradigm shift in the classification of personality disorder: The new models in DSM-5 and ICD-11",
+  "language": "de",
   "journal": "PiD - Psychotherapie im Dialog",
   "volume": "15",
   "issue": null,
@@ -13179,6 +14245,8 @@
    }
   ],
   "title": "Persönlichkeitsstörungen. Update zu Theorie und Therapie",
+  "title_translated": "Personality disorders: Update on theory and therapy",
+  "language": "de",
   "journal": null,
   "volume": null,
   "issue": null,
@@ -13224,6 +14292,8 @@
    }
   ],
   "title": "The total score of the Level of Personality Functioning Scale is empirically and theoretically well-justified: A reply to Zavlis (2025)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Mental Health",
   "volume": "19",
   "issue": "4",
@@ -13269,6 +14339,8 @@
    }
   ],
   "title": "Psychology of Human-Animal Intergroup Relations (PHAIR) ombudspersons’ evaluation of articles published in 2022 and 2023",
+  "title_translated": null,
+  "language": "en",
   "journal": "Psychology of Human-Animal Intergroup Relations",
   "volume": "4",
   "issue": null,
@@ -13298,6 +14370,8 @@
    }
   ],
   "title": "Beyond defending or abolishing Criterion A: Comment on Morey et al. (2022)",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality Disorders: Theory, Research, and Treatment",
   "volume": "13",
   "issue": "4",
@@ -13347,6 +14421,8 @@
    }
   ],
   "title": "The distinction between psychometric and clinimetric approaches will not move the field forward",
+  "title_translated": null,
+  "language": "en",
   "journal": "PsyArXiv",
   "volume": null,
   "issue": null,
@@ -13432,6 +14508,8 @@
    }
   ],
   "title": "Why stop at two opinions? – A reply to McCrae (2020)",
+  "title_translated": null,
+  "language": "en",
   "journal": "American Psychologist",
   "volume": "75",
   "issue": "5",
@@ -13469,6 +14547,8 @@
    }
   ],
   "title": "TBS-DTK Rezension: „PRECIRE JobFit“",
+  "title_translated": "TBS-DTK review: “PRECIRE JobFit”",
+  "language": "de",
   "journal": "Report Psychologie",
   "volume": "44",
   "issue": null,
@@ -13678,6 +14758,8 @@
    }
   ],
   "title": "Comment on “The challenge of transforming the diagnostic system for personality disorders”",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of Personality Disorders",
   "volume": "34",
   "issue": "Supplement C",
@@ -13719,6 +14801,8 @@
    }
   ],
   "title": "Oops, I did it again: The role of motivational conflicts and impaired psychological capacities in explaining the persistence of maladaptive behaviour",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Journal of Personality",
   "volume": "32",
   "issue": null,
@@ -13940,6 +15024,8 @@
    }
   ],
   "title": "The time has come for dimensional personality disorder diagnosis",
+  "title_translated": null,
+  "language": "en",
   "journal": "Personality and Mental Health",
   "volume": "12",
   "issue": "1",
@@ -13985,6 +15071,8 @@
    }
   ],
   "title": "How to capture emotional processing in a process-outcome study of psychoanalytic, psychodynamic, and cognitive-behavioral psychotherapies",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of the American Psychoanalytic Association",
   "volume": "62",
   "issue": "3",
@@ -14013,7 +15101,9 @@
     "given": "J."
    }
   ],
-  "title": "Assessing the DSM-5 Level of Personality Functioning and the OPD Level of Structural Integration Amounts to the Same Thing",
+  "title": "Assessing the DSM-5 Level of Personality Functioning and the OPD Level of Structural Integration amounts to the same thing",
+  "title_translated": null,
+  "language": "en",
   "journal": "European Society for the Study of Personality Disorders (ESSPD) Newsletter",
   "volume": "3",
   "issue": "1",
@@ -14063,6 +15153,8 @@
    }
   ],
   "title": "Psychoanalyse, psychoanalytisch orientierte Psychotherapie und kognitive Verhaltenstherapie bei Depressionen. Die Rolle des Psychotherapeuten – ein Vergleich",
+  "title_translated": "Psychoanalysis, psychoanalytically oriented psychotherapy, and cognitive behavioral therapy for depression: The role of the psychotherapist – a comparison",
+  "language": "de",
   "journal": "Jatros Neurologie & Psychiatrie",
   "volume": "6",
   "issue": null,
@@ -14108,6 +15200,8 @@
    }
   ],
   "title": "Mentalization moderates and mediates the link between psychopathy and aggressive behavior in male adolescents",
+  "title_translated": null,
+  "language": "en",
   "journal": "Journal of the American Psychoanalytic Association",
   "volume": "60",
   "issue": "3",
@@ -14157,6 +15251,8 @@
    }
   ],
   "title": "Interpersonal implications of pronoun use: Evidence from psychodynamic interviews with female inpatients",
+  "title_translated": null,
+  "language": "en",
   "journal": "Society for Interpersonal Theory and Research (SITAR) Newsletter",
   "volume": "11",
   "issue": "1",
@@ -14218,6 +15314,8 @@
    }
   ],
   "title": "Neue Validierungsstudien zur Operationalisierten Psychodynamischen Diagnostik (OPD-2)",
+  "title_translated": "New validation studies on Operationalized Psychodynamic Diagnosis (OPD-2)",
+  "language": "de",
   "journal": "Psychotherapeut",
   "volume": "55",
   "issue": "1",
